@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { ArrowDown, Github, Linkedin, Mail, MessageCircle } from "lucide-react";
 import { profile } from "@/lib/portfolio";
 
@@ -28,12 +29,9 @@ export default function Hero() {
           </div>
         </div>
         <div className="glass animate-floaty mx-auto flex aspect-square w-full max-w-sm flex-col items-center justify-center rounded-3xl p-8 text-center">
-          <div className="flex h-28 w-28 items-center justify-center rounded-full bg-gradient-to-br from-cyan-400 to-violet-500 text-4xl font-bold text-white" aria-label="Profile photo placeholder">AS</div>
+          <Image src="/profile.jpg" alt="Asad Sharif" width={224} height={224} priority className="h-56 w-56 rounded-full object-cover object-top ring-4 ring-cyan-400/40" />
           <p className="mt-5 text-xl font-bold">{profile.name}</p>
           <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">AI/ML Developer</p>
-          <p className="mt-4 text-sm text-slate-500 dark:text-slate-400">
-            Profile photo placeholder — replace the initials block in <code>src/components/Hero.tsx</code> with your photo.
-          </p>
         </div>
       </div>
       <div className="relative mt-16 flex justify-center">
